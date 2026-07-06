@@ -1,0 +1,3 @@
+Nome	Categoria	Valor	Razão Social
+--------------------------------------------
+Lucas	Alimentação	R$50.00	Ifood
